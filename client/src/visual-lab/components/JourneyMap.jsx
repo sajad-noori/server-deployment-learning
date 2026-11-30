@@ -1,5 +1,5 @@
 import { ArrowDown, ArrowLeftRight, ArrowUp, CheckCircle2, CircleHelp, Cloud, Code2, Database, Laptop, LockKeyhole, Package, Router, Server, ShieldCheck } from "lucide-react";
-import "./journey-map.css";
+import "../styles/journey-map.css";
 
 const icons = { monitor:Laptop, globe:Router, shield:ShieldCheck, server:Server, code:Code2, database:Database, check:CheckCircle2, laptop:Laptop, git:ArrowLeftRight, github:Cloud, package:Package, cloud:Cloud, sliders:Router, cpu:Code2, reply:ArrowUp, route:Router, lock:LockKeyhole };
 
